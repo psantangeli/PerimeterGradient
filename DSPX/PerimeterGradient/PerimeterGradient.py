@@ -3,7 +3,7 @@
 # [tool.dspx]
 # name = "Perimeter Gradient"
 # description = "Estimate additive sky gradients from four edge bands on a cropped linear integration."
-# author = "Perimeter Gradient project"
+# author = "Peter Santangeli"
 # category = "Background"
 # version = "0.10.1"
 # api = ">=0.1"
@@ -12,6 +12,29 @@
 """Perimeter Gradient for DSPX. NumPy engine, optional Tk desktop interface.
 The target is read only. Run with --both, --gradient or --corrected for no GUI.
 """
+# SPDX-License-Identifier: MIT
+# MIT License
+#
+# Copyright (c) 2026 Peter Santangeli
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+
 import sys
 import math
 import argparse
